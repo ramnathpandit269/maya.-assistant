@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Maya</string>
+    <string name="maya_subtitle_online">ऑनलाइन • तैयार</string>
+    <string name="maya_subtitle_listening">सुन रही हूँ...</string>
+    <string name="maya_subtitle_processing">सोच रही हूँ...</string>
+    <string name="maya_subtitle_speaking">बोल रही हूँ...</string>
+    <string name="maya_subtitle_live">Live मोड सक्रिय</string>
+    <string name="chat_input_placeholder">माया से कुछ भी...</string>
+    <string name="drawer_new_chat">+ New Chat</string>
+    <string name="drawer_history_title">चैट हिस्ट्री</string>
+    <string name="settings_title">माया सेटिंग्स</string>
+    <string name="cd_open_drawer">चैट हिस्ट्री खोलें</string>
+    <string name="cd_open_settings">सेटिंग्स खोलें</string>
+    <string name="cd_maya_orb">माया साइबर ऑर्ब</string>
+    <string name="cd_attach_media">फ़ोटो जोड़ें</string>
+    <string name="cd_mic_button">वॉइस रिकॉर्डिंग</string>
+    <string name="cd_send_message">मैसेज भेजें</string>
+    <string name="cd_live_mode">Live मोड</string>
+    <string name="cd_replay_voice">दोबारा सुनें</string>
+    <string name="overlay_notification_title">Maya Overlay Active</string>
+</resources>
